@@ -365,3 +365,15 @@ the package promises gets a change record.
   so the core still imports without numpy, and relaxes pyright's unknown-type checks because scipy
   and librosa ship no types.
 - **Review:** not needed.
+
+## D-027: Releases by merging a release pull request
+
+- **Question:** how is a version chosen, tagged and published, the same way in every honeworks package?
+- **Choice:** [design/versioning.md](versioning.md): SemVer with the 0.x rule (a breaking change bumps the
+  minor), the `[Unreleased]` headings of `CHANGELOG.md` decide the bump, and part 2 names what is public.
+  Merging a pull request titled `Release vX.Y.Z` is the release: `tag.yml` checks the changelog, the
+  version file and the title, tags the merge commit and starts `release.yml` (CI, PyPI trusted
+  publishing, the GitHub release with the changelog section). No one tags by hand. `changelog.yml` asks
+  every pull request for an entry unless it is labelled `no-changelog`. The same files as hone-flow,
+  hone-models and hone-select; a workflow change, not a change to the library, so no change record.
+- **Review:** not needed.
