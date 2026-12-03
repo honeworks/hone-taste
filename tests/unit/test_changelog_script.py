@@ -1,7 +1,7 @@
 """scripts/changelog.sh answers what the release workflows ask of CHANGELOG.md (design/versioning.md).
 
 Each case runs the script as a subprocess on a throwaway CHANGELOG, given through the CHANGELOG
-variable, and the last two on the real one.
+variable, and the last one on the real one.
 """
 
 import os

@@ -16,7 +16,7 @@ Look at `git diff main...HEAD --stat` and the diff itself, then apply every row 
 | adds an extra or a dependency | `pyproject.toml`, the install section of `README.md`, `docs/adapters.md`, the reason in `design/decisions.md` |
 | adds, moves or renames a module | the "Layout" of `AGENTS.md`, `design/current.md` §9 |
 | adds a concept users should know | a new example (`add-example`) |
-| is visible to users | `CHANGELOG.md`, top (unreleased) section: Added / Changed / Deprecated / Removed / Fixed, linking the change record |
+| is visible to users | `CHANGELOG.md`, `## [Unreleased]`: Added / Changed / Deprecated / Removed / Fixed / Security, linking the change record (a pull request that changes nothing that ships takes the `no-changelog` label; `design/versioning.md`) |
 | implements a change record | its status: `implemented in <next version>` |
 | is a judgment call without a record | `design/decisions.md`, next `D-` number |
 | changes a rule or command contributors use | `CONTRIBUTING.md`, `AGENTS.md`, and the skill in `.claude/skills/` that describes it |
