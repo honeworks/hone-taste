@@ -40,13 +40,6 @@ uv add hone-taste                      # the same with uv
 pip install "hone-taste[openai,cli]"   # with extras (table below)
 ```
 
-Until the package is on PyPI, install it from GitHub:
-
-```bash
-pip install "git+https://github.com/honeworks/hone-taste"
-pip install "hone-taste[songs] @ git+https://github.com/honeworks/hone-taste"   # with an extra
-```
-
 Python 3.11 or newer. The core depends only on pydantic.
 
 | Extra | Adds | Pulls in |
