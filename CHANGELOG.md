@@ -7,6 +7,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-03
+
 The design of this release: [design/changes/0001-initial-design.md](design/changes/0001-initial-design.md).
 
 ### Added (song quality)
@@ -98,3 +100,6 @@ The design of this release: [design/changes/0001-initial-design.md](design/chang
 - Real-model suite (`tests/gpu`): audience panel via Ollama `/v1`, reward model, SongEval, Audiobox,
   Binoculars.
 - THIRD_PARTY_NOTICES.md (slop-score lists, SongEval head).
+
+[Unreleased]: https://github.com/honeworks/hone-taste/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/honeworks/hone-taste/releases/tag/v0.1.0
